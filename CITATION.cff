@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the repository or the associated dissertation."
+title: "Pneumonia Detection with Vision Transformers: Paired Statistical Comparison, Patient-Level Inference and QC-Leakage Quantification"
+abstract: "A Vision Transformer pipeline for paediatric chest X-ray pneumonia classification with a reusable statistical-rigour layer: Wilson intervals, exact McNemar, DeLong AUC, paired bootstrap and Holm-Bonferroni correction, extended with patient-level (cluster) bootstrap and CR1 cluster-robust McNemar inference, a three-arm QC-threshold leakage experiment, an exact McNemar power and minimum-detectable-effect planner, and a generated CLAIM 2024 compliance report."
+authors:
+  - family-names: Gupta
+    given-names: Rahul
+    affiliation: "Southampton Solent University"
+version: 1.1.0
+date-released: 2026-12-01
+license: MIT
+type: software
+keywords:
+  - pneumonia
+  - chest X-ray
+  - vision transformer
+  - McNemar
+  - DeLong
+  - bootstrap
+  - cluster-robust inference
+  - design effect
+  - data leakage
+  - statistical power
+  - CLAIM 2024
+  - reproducibility
